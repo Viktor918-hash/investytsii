@@ -5,10 +5,11 @@
   "scripts": {
     "dev": "slidev --open",
     "dev:vibe": "slidev vibe/slides.md --open",
-    "build": "slidev build --base /investytsii/ && slidev build slides-8.md --base /investytsii/8/ --out dist/8 && slidev build vibe/slides.md --base /investytsii/vibe/ --out ../dist/vibe && slidev build vibe/slides-8.md --base /investytsii/vibe/8/ --out ../dist/vibe/8",
+    "build": "slidev build --base /investytsii/ && slidev build slides-8.md --base /investytsii/8/ --out dist/8 && slidev build vibe/slides.md --base /investytsii/vibe/ --out ../dist/vibe && slidev build vibe/slides-8.md --base /investytsii/vibe/8/ --out ../dist/vibe/8 && slidev build kultura-17/slides.md --base /investytsii/kultura-17/ --out ../dist/kultura-17",
     "export": "slidev export",
     "dev:8": "slidev slides-8.md --open",
-    "dev:vibe:8": "slidev vibe/slides-8.md --open"
+    "dev:vibe:8": "slidev vibe/slides-8.md --open",
+    "dev:kultura": "slidev kultura-17/slides.md --open"
   },
   "dependencies": {
     "@slidev/cli": "^53.1.0",
