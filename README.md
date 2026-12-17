@@ -14,6 +14,10 @@
 
 - https://viktor918-hash.github.io/investytsii/kultura-17/
 
+## Галактика мого Я (5 клас, гра на повторення понять)
+
+- https://viktor918-hash.github.io/investytsii/galaktyka/
+
 ## Локальний запуск
 
 ```bash

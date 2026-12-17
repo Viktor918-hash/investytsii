@@ -26,6 +26,7 @@ jobs:
       - run: npm install
       - run: npm run build
       - run: for d in dist dist/8 dist/vibe dist/vibe/8 dist/kultura-17; do cp $d/index.html $d/404.html; done
+      - run: mkdir -p dist/galaktyka && cp galaktyka/index.html dist/galaktyka/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
